@@ -1,0 +1,7 @@
+* { box-sizing: border-box; }
+html, body { margin: 0; min-height: 100%; background: #10222e; }
+body { display: grid; place-items: center; min-height: 100vh; font-family: Georgia, serif; }
+#stage { width: min(100vw, calc(100vh * 1.6)); }
+canvas { display: block; width: 100%; height: auto; cursor: crosshair; outline: none; }
+canvas:focus-visible { box-shadow: 0 0 0 3px #ffd166; }
+#fallback { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
